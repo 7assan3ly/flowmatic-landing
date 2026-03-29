@@ -2,19 +2,21 @@
 
 export default function Navbar() {
   return (
-    <nav style={{
-      position: "fixed",
-      top: 0, left: 0, right: 0,
-      zIndex: 100,
-      padding: "0 40px",
-      height: "68px",
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "space-between",
-      borderBottom: "1px solid var(--border)",
-      background: "rgba(8,11,18,0.85)",
-      backdropFilter: "blur(20px)",
-    }}>
+    <nav
+      className="nav-wrapper" 
+      style={{
+        position: "fixed",
+        top: 0, left: 0, right: 0,
+        zIndex: 100,
+        padding: "0 40px",
+        height: "68px",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "space-between",
+        borderBottom: "1px solid var(--border)",
+        background: "rgba(8,11,18,0.85)",
+        backdropFilter: "blur(20px)",
+      }}>
 
       {/* LOGO */}
       <a href="#" style={{ display: "flex", alignItems: "center", gap: "10px", textDecoration: "none" }}>
@@ -40,7 +42,7 @@ export default function Navbar() {
       </a>
 
       {/* LINKS */}
-      <ul style={{ display: "flex", alignItems: "center", gap: 32, listStyle: "none" }}>
+      <ul className="nav-links" style={{ display: "flex", alignItems: "center", gap: 32, listStyle: "none" }}>
         {["Features", "Pricing", "Docs", "Blog"].map((link) => (
           <li key={link}>
             <a href={`#${link.toLowerCase()}`} style={{

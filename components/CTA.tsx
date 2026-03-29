@@ -1,7 +1,7 @@
 export default function CTA() {
   return (
     <section style={{ padding: "80px 24px 120px", textAlign: "center" }}>
-      <div style={{
+      <div className="cta-box" style={{
         maxWidth: 700, margin: "0 auto",
         background: "var(--bg2)",
         border: "1px solid var(--border)",

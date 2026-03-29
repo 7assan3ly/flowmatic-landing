@@ -2,7 +2,7 @@ const links = ["Privacy", "Terms", "Status", "Twitter"];
 
 export default function Footer() {
   return (
-    <footer style={{
+    <footer className="footer-wrapper" style={{
       borderTop: "1px solid var(--border)",
       padding: "40px",
       display: "flex",

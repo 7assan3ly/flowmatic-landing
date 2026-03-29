@@ -44,7 +44,7 @@ export default function Pricing() {
         Start free. Upgrade when you&apos;re ready. No hidden fees.
       </p>
 
-      <div style={{
+      <div className="pricing-grid" style={{
         display: "grid", gridTemplateColumns: "repeat(3, 1fr)",
         gap: 20, maxWidth: 1000, margin: "60px auto 0", textAlign: "left",
       }}>

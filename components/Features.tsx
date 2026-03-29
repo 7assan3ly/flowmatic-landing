@@ -41,7 +41,7 @@ export default function Features() {
         From simple automations to complex multi-step workflows — Flowmatic has you covered.
       </p>
 
-      <div style={{
+      <div className="features-grid" style={{
         display: "grid", gridTemplateColumns: "repeat(3, 1fr)",
         gap: 1, background: "var(--border)",
         border: "1px solid var(--border)", borderRadius: 16, overflow: "hidden",

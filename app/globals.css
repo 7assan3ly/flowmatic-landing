@@ -36,3 +36,38 @@ body::after {
   pointer-events: none;
   z-index: 0;
 }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .nav-links { display: none !important; }
+  .nav-wrapper { padding: 0 20px !important; }
+
+  /* HERO */
+  .hero-cta { flex-direction: column !important; }
+  .dash-body { grid-template-columns: 1fr !important; }
+  .dash-sidebar { display: none !important; }
+  .dash-metrics { grid-template-columns: repeat(2, 1fr) !important; }
+
+  /* FEATURES */
+  .features-grid { grid-template-columns: 1fr !important; }
+
+  /* PRICING */
+  .pricing-grid { grid-template-columns: 1fr !important; }
+
+  /* CTA */
+  .cta-box { padding: 40px 24px !important; }
+
+  /* FOOTER */
+  .footer-wrapper {
+    flex-direction: column !important;
+    gap: 16px !important;
+    text-align: center !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .dash-metrics { grid-template-columns: 1fr !important; }
+  .logos-row { gap: 20px !important; }
+}

@@ -73,7 +73,7 @@ export default function Hero() {
       </p>
 
       {/* CTA BUTTONS */}
-      <div style={{ display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap", justifyContent: "center", marginBottom: 48 }}>
+      <div className="hero-cta" style={{ display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap", justifyContent: "center", marginBottom: 48 }}>
         <button style={{
           fontSize: 16, fontWeight: 500, color: "white",
           background: "linear-gradient(135deg, #4F7EFF, #7B5EFF)",
@@ -156,10 +156,10 @@ export default function Hero() {
           </div>
 
           {/* DASHBOARD BODY */}
-          <div style={{ display: "grid", gridTemplateColumns: "200px 1fr", minHeight: 340 }}>
+          <div className="dash-body" style={{ display: "grid", gridTemplateColumns: "200px 1fr", minHeight: 340 }}>
 
             {/* SIDEBAR */}
-            <div style={{
+            <div className="dash-sidebar" style={{
               borderRight: "1px solid var(--border)",
               padding: "20px 12px",
               display: "flex", flexDirection: "column", gap: 4,
@@ -186,7 +186,7 @@ export default function Hero() {
             <div style={{ padding: 24, display: "flex", flexDirection: "column", gap: 20 }}>
 
               {/* METRICS */}
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 12 }}>
+              <div className="dash-metrics" style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 12 }}>
                 {[
                   { label: "Tasks automated", val: "12,847", change: "↑ 24% this week" },
                   { label: "Time saved", val: "284h", change: "↑ 18% this week" },
